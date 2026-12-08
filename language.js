@@ -6,7 +6,7 @@ const translations = {
     "home-subtitle": "Data Science & Machine Learning Engineer",
     "home-description": "Building intelligent data-driven solutions | ML Model Development | Data Analytics & Visualization",
     "home-lang-en": "English - Fluent",
-    "home-lang-de": "German - B1",
+    "home-lang-de": "German - B2",
 
     // Skills Section
     "skills-title": "Technical Expertise",
@@ -31,9 +31,9 @@ const translations = {
     "experience-title": "Professional Experience",
     "exp-title-1": "Associate Data Scientist",
     "exp-company": "Blue Data Consulting Pvt Ltd",
-    "exp-date-1": "03/2022 - 10/2024",
+    "exp-date-1": "03/2022 - 08/2024",
     "exp-date-2": "11/2021 - 02/2022",
-    "exp-title-2": "Data Science Intern",
+    "exp-title-2": "AI & Data Science Intern",
 
     // Featured Projects
     "featured-projects": "Featured Projects",
@@ -64,7 +64,7 @@ const translations = {
     "home-subtitle": "Data Science & Machine Learning Engineer",
     "home-description": "Intelligente datengesteuerte Lösungen | ML-Modellentwicklung | Datenanalytik & Visualisierung",
     "home-lang-en": "Englisch - Fließend",
-    "home-lang-de": "Deutsch - B1",
+    "home-lang-de": "Deutsch - B2",
 
     // Skills Section
     "skills-title": "Technische Expertise",
@@ -89,9 +89,9 @@ const translations = {
     "experience-title": "Berufliche Erfahrung",
     "exp-title-1": "Associate Data Scientist",
     "exp-company": "Blue Data Consulting Pvt Ltd",
-    "exp-date-1": "03/2022 - 10/2024",
+    "exp-date-1": "03/2022 - 08/2024",
     "exp-date-2": "11/2021 - 02/2022",
-    "exp-title-2": "Data Science Praktikant",
+    "exp-title-2": "AI & Data Science Praktikant",
 
     // Featured Projects
     "featured-projects": "Ausgewählte Projekte",
