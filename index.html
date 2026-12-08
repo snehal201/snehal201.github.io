@@ -118,23 +118,23 @@
                             <span class="badge badge--live"><i class='bx bx-radio-circle-marked'></i> <span data-i18n="bLive">Live demo</span></span>
                         </div>
                         <h3 class="case__title">FinDoc Copilot</h3>
-                        <p class="case__sub" data-i18n="c1sub">Ask questions about annual reports and banking rules in German or English, and see the exact page every answer comes from.</p>
+                        <p class="case__sub" data-i18n="c1sub">Ask questions about annual reports and banking rules in German or English, with the source page for every answer.</p>
                         <ul class="case__steps">
-                            <li><strong data-i18n="lblProblem">Problem</strong><span data-i18n="c1p">Analysts spend a lot of time searching long annual reports and regulatory documents, and general chatbots answer without showing a source.</span></li>
-                            <li><strong data-i18n="lblApproach">Approach</strong><span data-i18n="c1a">Hybrid retrieval that fuses BM25 with multilingual-e5 vectors in ChromaDB, table-aware chunking with section headers, and finance synonym expansion. Answers come from a local LLM (Ollama) or the Claude API.</span></li>
-                            <li><strong data-i18n="lblResult">Result</strong><span data-i18n="c1r">On 10 real annual reports and a 16-question gold set, the right passage ranks first almost three times as often as before.</span></li>
+                            <li><strong data-i18n="lblProblem">Problem</strong><span data-i18n="c1p">Long reports and regulatory texts are slow to search, and chatbots answer without sources.</span></li>
+                            <li><strong data-i18n="lblApproach">Approach</strong><span data-i18n="c1a">Hybrid search (BM25 + multilingual-e5 vectors in ChromaDB), table-aware chunking and finance synonym expansion. Answers via Ollama or the Claude API.</span></li>
+                            <li><strong data-i18n="lblResult">Result</strong><span data-i18n="c1r">The right passage ranks first almost 3× as often (10 annual reports, 16 test questions).</span></li>
                         </ul>
                         <div class="metrics">
                             <div class="metric"><b>0.19 → 0.56</b><span>hit@1</span></div>
                             <div class="metric"><b>0.44 → 0.69</b><span>hit@6</span></div>
                             <div class="metric"><b>0.29 → 0.63</b><span>MRR</span></div>
                         </div>
-                        <div class="stack"><span>Python</span><span>ChromaDB</span><span>sentence-transformers</span><span>BM25</span><span>FastAPI</span><span>Streamlit</span><span>Docker</span><span>pytest</span></div>
+                        <div class="stack"><span>Python</span><span>ChromaDB</span><span>BM25</span><span>FastAPI</span><span>Streamlit</span><span>Docker</span></div>
                         <div class="case__links">
                             <a class="btn btn--primary btn--sm" href="https://findoc-copilot.streamlit.app/" target="_blank" rel="noopener"><i class='bx bx-play-circle'></i> <span data-i18n="tryDemo">Try the demo</span></a>
                             <a class="btn btn--ghost btn--sm" href="https://github.com/snehal201/findoc-copilot" target="_blank" rel="noopener"><i class='bx bxl-github'></i> <span data-i18n="code">Code</span></a>
+                            <span class="case__hint"><i class='bx bx-time-five'></i> <span data-i18n="wakeNote">Free hosting: may take ~30 s to wake up.</span></span>
                         </div>
-                        <p class="case__hint"><i class='bx bx-time-five'></i> <span data-i18n="wakeNote">Free hosting: if the demo has been idle, it can take about 30 seconds to start.</span></p>
                     </div>
                 </article>
 
@@ -415,12 +415,12 @@
     workLead: "Drei Projekte mit Live-Demo: was das Problem war, wie ich es angegangen bin und was dabei herauskam.",
     bFeatured: "Highlight", bLive: "Live-Demo",
     lblProblem: "Problem", lblApproach: "Ansatz", lblResult: "Ergebnis",
-    c1sub: "Fragen zu Geschäftsberichten und Bankvorschriften auf Deutsch oder Englisch stellen und zu jeder Antwort die genaue Seite sehen.",
-    c1p: "Analysten verbringen viel Zeit mit der Suche in langen Geschäftsberichten und Regulierungstexten, und allgemeine Chatbots antworten ohne Quelle.",
-    c1a: "Hybride Suche, die BM25 mit multilingual-e5-Vektoren in ChromaDB kombiniert, tabellenbewusstes Chunking mit Abschnittsüberschriften und Erweiterung um Finanz-Synonyme. Die Antworten kommen von einem lokalen LLM (Ollama) oder der Claude API.",
-    c1r: "Auf 10 echten Geschäftsberichten mit 16 Testfragen steht die richtige Textstelle fast dreimal so oft an erster Stelle wie vorher.",
+    c1sub: "Fragen zu Geschäftsberichten und Bankvorschriften auf Deutsch oder Englisch, mit Quellseite zu jeder Antwort.",
+    c1p: "Lange Berichte und Regulierungstexte sind mühsam zu durchsuchen, und Chatbots antworten ohne Quelle.",
+    c1a: "Hybride Suche (BM25 + multilingual-e5-Vektoren in ChromaDB), tabellenbewusstes Chunking und Finanz-Synonyme. Antworten über Ollama oder die Claude API.",
+    c1r: "Die richtige Textstelle steht fast 3× so oft an erster Stelle (10 Geschäftsberichte, 16 Testfragen).",
     tryDemo: "Demo ausprobieren", code: "Code",
-    wakeNote: "Kostenloses Hosting: Wenn die Demo länger nicht genutzt wurde, kann der Start etwa 30 Sekunden dauern.",
+    wakeNote: "Kostenloses Hosting: Start kann ca. 30 s dauern.",
     c2t: "Mietpreis-Vorhersage Deutschland",
     c2sub: "Schätzt die Monatsmiete einer Wohnung in Deutschland aus wenigen Angaben.",
     c2p: "Mieten schwanken stark nach Bundesland, Größe und Baujahr. Ob eine Miete fair ist, lässt sich schwer einschätzen.",
