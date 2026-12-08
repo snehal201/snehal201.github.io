@@ -1,672 +1,546 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Snehalkumar Tandel - Data Science & Machine Learning Engineer">
+    <title>Snehalkumar Tandel — Data Scientist (ML, NLP &amp; Computer Vision)</title>
+    <meta name="description" content="Snehalkumar Tandel, data scientist in Berlin. Machine learning, NLP/RAG and computer vision projects with live demos. Open to full-time roles in Germany from February 2027.">
+    <meta property="og:title" content="Snehalkumar Tandel — Data Scientist">
+    <meta property="og:description" content="ML, NLP and computer vision projects with live demos. Open to full-time roles in Germany from February 2027.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/img/findoc.jpg">
+    <meta name="theme-color" content="#070b10">
 
-    <link rel="stylesheet" href="assets/css/styles.css">
-
-    <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.7/css/boxicons.min.css' rel='stylesheet'>
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.2/css/all.css"
-        integrity="sha384-vSIIfh2YWi9wW0r9iZe7RJPrKwp6bG+s9QZMoITbCckVJqGCCRhc+ccxNcdpHuYu" crossorigin="anonymous">
-
-    <script src="https://unpkg.com/focus-visible@5.0.2/dist/focus-visible.js" defer></script>
-
-    <title>Snehalkumar Tandel — Data Science & ML Engineer</title>
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <link rel="stylesheet" href="assets/css/site.css">
 </head>
 
 <body>
-    <header class="l-header">
-        <nav class="nav bd-grid-heder">
-            <div>
-                <a href="#" class="nav__logo">Snehalkumar Tandel</a>
+<header class="header" id="header">
+    <nav class="container nav" aria-label="Main">
+        <a href="#top" class="brand" aria-label="Snehalkumar Tandel, back to top">
+            <span class="brand__mark">ST</span>
+            <span class="brand__name">Snehalkumar Tandel</span>
+        </a>
+
+        <ul class="nav__links" id="nav-links">
+            <li><a class="nav__link" href="#work" data-i18n="navWork">Work</a></li>
+            <li><a class="nav__link" href="#about" data-i18n="navAbout">About</a></li>
+            <li><a class="nav__link" href="#experience" data-i18n="navExp">Experience</a></li>
+            <li><a class="nav__link" href="#skills" data-i18n="navSkills">Skills</a></li>
+            <li><a class="nav__link" href="#contact" data-i18n="navContact">Contact</a></li>
+        </ul>
+
+        <div class="nav__right">
+            <div class="lang" role="group" aria-label="Language">
+                <button type="button" data-lang="en" class="is-on">EN</button>
+                <button type="button" data-lang="de">DE</button>
             </div>
-
-            <div class="nav__menu" id="nav-menu">
-                <ul class="nav__list">
-                    <li class="nav__item"><a href="#home" class="nav__link active nav-icon" aria-label="Home" title="Home"><i class='bx bx-home bx-sm'></i></a></li>
-                    <li class="nav__item"><a href="#skills" class="nav__link nav-icon" aria-label="Skills" title="Skills"><i class='bx bx-star bx-sm'></i></a></li>
-                    <li class="nav__item"><a href="#Experience" class="nav__link nav-icon" aria-label="Experience" title="Experience"><i class='bx bx-category bx-sm'></i></a></li>
-                    <li class="nav__item"><a href="#education" class="nav__link nav-icon" aria-label="Education" title="Education"><i class='bx bx-book-open bx-sm'></i></a></li>
-                    <li class="nav__item"><a href="#featured" class="nav__link nav-icon" aria-label="Projects" title="Projects"><i class='bx bx-bar-chart-alt-2 bx-sm'></i></a></li>
-                    <li class="nav__item"><a href="#project" class="nav__link nav-icon" aria-label="Other projects" title="Other projects"><i class='bx bx-file bx-sm'></i></a></li>
-                    <li class="nav__item"><a href="#contact" class="nav__link nav-icon" aria-label="Contact" title="Contact"><i class='bx bx-message bx-sm'></i></a></li>
-                </ul>
-            </div>
-
-            <!-- LANGUAGE SELECTOR (note: class is lang-on, NOT active) -->
-            <div class="language-selector">
-                <button type="button" class="lang-btn lang-on" data-lang="en">EN</button>
-                <span class="lang-sep">|</span>
-                <button type="button" class="lang-btn" data-lang="de">DE</button>
-            </div>
-
-            <div class="nav__toggle" id="nav-toggle">
-                <i class='bx bx-menu'></i>
-            </div>
-        </nav>
-    </header>
-
-    <main class="l-main">
-        <section class="home bd-grid" id="home">
-            <div class="home__data">
-                <h1 class="home__title">
-                    <span data-i18n="hi">Hi,</span><br>
-                    <span data-i18n="im">I'm</span> <span class="home__title-color">Snehalkumar Tandel</span><br>
-                    <span class="typed-text" id="typed-text"></span><span class="cursor typing" id="typed-cursor">&nbsp;</span>
-                </h1>
-
-                <p class="home__roles" data-i18n="roles">Data Scientist &nbsp;·&nbsp; Data Analyst &nbsp;·&nbsp; NLP &amp; GenAI Developer</p>
-
-                <div class="home__languages">
-                    <span class="lang-badge"><i class='bx bx-world'></i> <span data-i18n="langEn">English — Fluent</span></span>
-                    <span class="lang-badge"><i class='bx bx-world'></i> <span data-i18n="langDe">German — B2</span></span>
-                </div>
-
-                <p class="home__status" data-i18n="status">MSc Data Science student in Berlin, graduating 02/2027. Looking for full-time data science and ML roles across Germany from February 2027.</p>
-            </div>
-
-            <div class="home__social">
-                <a href="https://www.linkedin.com/in/snehalkumar-tandel/" target="_blank" rel="noopener"
-                    class="home__social-icon"><i class='bx bxl-linkedin'></i></a>
-                <a href="https://github.com/snehal201" target="_blank" rel="noopener" class="home__social-icon"><i
-                        class='bx bxl-github'></i></a>
-            </div>
-        </section>
-
-
-        <section class="skills section" id="skills">
-            <h2 class="section-title" data-i18n="skillsTitle">Technical Skills</h2>
-
-            <div class="skills__container bd-grid">
-                <div>
-                    <h2 class="skills__subtitle" data-i18n="skillsSub">Professional Expertise</h2>
-                    <p class="skills__text" data-i18n="skillsText">
-                        I build end-to-end data science solutions — from data extraction and exploratory analysis through model training, deployment and interactive visualisation.
-                    </p>
-
-                    <div class="skills__data">
-                        <div class="skills__names">
-                            <i class='bx bx-code-alt skills__icon'></i>
-                            <span class="skills__name">
-                                <span data-i18n="sk1">Programming &amp; Databases</span>
-                                <span class="skills__detail">Python, SQL, MySQL, PostgreSQL, MongoDB, BeautifulSoup, Scrapy</span>
-                            </span>
-                        </div>
-                    </div>
-
-                    <div class="skills__data">
-                        <div class="skills__names">
-                            <i class='bx bxl-python skills__icon'></i>
-                            <span class="skills__name">
-                                <span data-i18n="sk2">Data Science &amp; Machine Learning</span>
-                                <span class="skills__detail">Pandas, NumPy, Scikit-learn, XGBoost, PyTorch, TensorFlow, Keras, Time Series (ARIMA, Prophet, LSTM)</span>
-                            </span>
-                        </div>
-                    </div>
-
-                    <div class="skills__data">
-                        <div class="skills__names">
-                            <i class='bx bx-bar-chart-alt-2 skills__icon'></i>
-                            <span class="skills__name">
-                                <span data-i18n="sk3">Visualisation &amp; BI</span>
-                                <span class="skills__detail">Power BI, Streamlit, Matplotlib, Seaborn, Plotly, Dashboard Design</span>
-                            </span>
-                        </div>
-                    </div>
-
-                    <div class="skills__data">
-                        <div class="skills__names">
-                            <i class='bx bx-cloud-upload skills__icon'></i>
-                            <span class="skills__name">
-                                <span data-i18n="sk4">Cloud &amp; Data Engineering</span>
-                                <span class="skills__detail">AWS, Azure, Docker, Kubernetes, Apache Airflow, Spark/PySpark, dbt, FastAPI, Flask, Git/GitHub, CI/CD</span>
-                            </span>
-                        </div>
-                    </div>
-
-                    <div class="skills__data">
-                        <div class="skills__names">
-                            <i class='bx bx-brain skills__icon'></i>
-                            <span class="skills__name">
-                                <span data-i18n="sk5">NLP &amp; Generative AI</span>
-                                <span class="skills__detail">RAG, hybrid search (BM25 + embeddings), ChromaDB, Hugging Face, Transformers, BERT, Ollama, Claude API, SpaCy, NLTK</span>
-                            </span>
-                        </div>
-                    </div>
-
-                    <div class="skills__data">
-                        <div class="skills__names">
-                            <i class='bx bx-scan skills__icon'></i>
-                            <span class="skills__name">
-                                <span data-i18n="sk6">Computer Vision</span>
-                                <span class="skills__detail">OpenCV, YOLO, CNNs, OCR, Object Detection, Image Classification</span>
-                            </span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skills__imgbox">
-                    <img src="assets/img/skills.jpeg" alt="Technical Skills" class="skills__img">
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== EXPERIENCE (Google XYZ format) ===== -->
-        <section class="experience section" id="Experience">
-            <h2 class="section-title" data-i18n="expTitle">Experience</h2>
-
-            <div class="exp__container bd-grid">
-
-                <article class="exp__item">
-                    <div class="exp__marker"></div>
-                    <div class="exp__body">
-                        <div class="exp__head">
-                            <div>
-                                <h3 class="exp__role" data-i18n="exp1Role">Associate Data Scientist</h3>
-                                <p class="exp__company">Blue Data Consulting Pvt Ltd</p>
-                            </div>
-                            <span class="exp__date">03/2022 — 08/2024</span>
-                        </div>
-                        <ul class="exp__points">
-                            <li data-i18n="exp1p1">Improved classification model accuracy to <strong>98%</strong> by re-engineering the feature pipeline and tuning gradient-boosted ensembles (XGBoost, Random Forest) across five production models.</li>
-                            <li data-i18n="exp1p2">Cut manual reporting effort by <strong>~70%</strong> for business stakeholders by designing and shipping interactive Streamlit dashboards backed by live SQL queries.</li>
-                            <li data-i18n="exp1p3">Reduced data preparation time from days to <strong>under 2 hours</strong> by automating ingestion, cleaning and validation with Apache Airflow DAGs.</li>
-                            <li data-i18n="exp1p5">Automated document verification with OCR, cutting manual checking effort by <strong>40%</strong>.</li>
-                            <li data-i18n="exp1p6">Built and deployed computer vision models with TensorFlow and OpenCV, including real-time object detection with YOLO.</li>
-                            <li data-i18n="exp1p7">Analysed <strong>100,000+ customer reviews</strong> in Python, using a BeautifulSoup scraping and data pipeline I built.</li>
-                            <li data-i18n="exp1p4">Delivered <strong>6+ end-to-end ML projects</strong> from requirement gathering to deployment by partnering with business, engineering and QA teams.</li>
-                        </ul>
-                    </div>
-                </article>
-
-                <article class="exp__item">
-                    <div class="exp__marker"></div>
-                    <div class="exp__body">
-                        <div class="exp__head">
-                            <div>
-                                <h3 class="exp__role" data-i18n="exp2Role">AI &amp; Data Science Intern</h3>
-                                <p class="exp__company">Blue Data Consulting Pvt Ltd</p>
-                            </div>
-                            <span class="exp__date">11/2021 — 02/2022</span>
-                        </div>
-                        <ul class="exp__points">
-                            <li data-i18n="exp2p0">Forecast sales trends with ARIMA, SARIMA and SARIMAX at <strong>90% accuracy</strong>.</li>
-                            <li data-i18n="exp2p1">Shortened weekly analysis turnaround by <strong>40%</strong> by building reusable Python and Power BI reporting templates for the analytics team.</li>
-                            <li data-i18n="exp2p2">Raised baseline model performance by <strong>12%</strong> by running structured EDA, outlier treatment and cross-validated hyper-parameter searches.</li>
-                            <li data-i18n="exp2p3">Supported production readiness of two ML models by writing evaluation notebooks and documenting model assumptions and limitations.</li>
-                        </ul>
-                    </div>
-                </article>
-
-            </div>
-        </section>
-
-        <!-- ===== EDUCATION ===== -->
-        <section class="experience section" id="education">
-            <h2 class="section-title" data-i18n="eduTitle">Education</h2>
-
-            <div class="exp__container bd-grid">
-
-                <article class="exp__item">
-                    <div class="exp__marker"></div>
-                    <div class="exp__body">
-                        <div class="exp__head">
-                            <div>
-                                <h3 class="exp__role" data-i18n="edu1Role">MSc Data Science</h3>
-                                <p class="exp__company">University of Europe for Applied Sciences, Potsdam</p>
-                            </div>
-                            <span class="exp__date">09/2024 — 02/2027</span>
-                        </div>
-                        <ul class="exp__points">
-                            <li data-i18n="edu1p1"><strong>Thesis (in progress):</strong> detecting and grading diabetic retinopathy in retinal fundus images, comparing a classical preprocessing + CNN pipeline with a raw-image CNN baseline, with Grad-CAM for explainability.</li>
-                        </ul>
-                    </div>
-                </article>
-
-                <article class="exp__item">
-                    <div class="exp__marker"></div>
-                    <div class="exp__body">
-                        <div class="exp__head">
-                            <div>
-                                <h3 class="exp__role" data-i18n="edu2Role">Post Graduate Diploma in Data Science and Machine Learning</h3>
-                                <p class="exp__company">Rashtriya Raksha University, Gandhinagar, India</p>
-                            </div>
-                            <span class="exp__date">12/2020 — 11/2021</span>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="exp__item">
-                    <div class="exp__marker"></div>
-                    <div class="exp__body">
-                        <div class="exp__head">
-                            <div>
-                                <h3 class="exp__role" data-i18n="edu3Role">BSc Physics (First Class)</h3>
-                                <p class="exp__company">Veer Narmad South Gujarat University, India</p>
-                            </div>
-                            <span class="exp__date">06/2017 — 09/2020</span>
-                        </div>
-                    </div>
-                </article>
-
-            </div>
-        </section>
-
-        <!-- ===== AWARDS ===== -->
-        <section class="awards section" id="awards">
-            <h2 class="section-title" data-i18n="awardsTitle">Awards</h2>
-            <div class="awards__grid bd-grid">
-                <div class="award__card">
-                    <i class='bx bx-trophy award__icon'></i>
-                    <div>
-                        <h3 class="award__title" data-i18n="aw1t">3rd place, All India Amazon Hackathon</h3>
-                        <p class="award__text" data-i18n="aw1d">2021 · out of 360,000+ teams</p>
-                    </div>
-                </div>
-                <div class="award__card">
-                    <i class='bx bx-medal award__icon'></i>
-                    <div>
-                        <h3 class="award__title" data-i18n="aw2t">Employee of the Year</h3>
-                        <p class="award__text" data-i18n="aw2d">2023 · Blue Data Consulting</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== FEATURED PROJECT ===== -->
-        <section class="featured section" id="featured">
-            <h2 class="section-title" data-i18n="featTitle">Featured Project</h2>
-            <div class="bd-grid">
-                <div class="dash__card feat__card">
-                    <div class="feat__head">
-                        <i class='bx bx-file-find feat__icon'></i>
-                        <div>
-                            <h3 class="dash__title" data-i18n="featName">FinDoc Copilot</h3>
-                            <p class="feat__sub" data-i18n="featSub">Bilingual (DE/EN) question answering over annual reports and banking regulation</p>
-                        </div>
-                    </div>
-                    <p class="dash__desc" data-i18n="featDesc">A RAG assistant that answers questions about financial documents and cites the page each answer comes from. It combines BM25 and vector search (ChromaDB, multilingual-e5, reciprocal rank fusion), uses table-aware chunking with contextual headers, and runs on a local model through Ollama or on the Claude API.</p>
-                    <div class="feat__metrics">
-                        <div class="feat__metric"><span class="feat__num">0.19 → 0.56</span><span class="feat__label" data-i18n="featM1">hit@1, hybrid retrieval</span></div>
-                        <div class="feat__metric"><span class="feat__num">0.44 → 0.69</span><span class="feat__label" data-i18n="featM2">hit@6</span></div>
-                        <div class="feat__metric"><span class="feat__num">10</span><span class="feat__label" data-i18n="featM3">real annual reports, 16-question gold set</span></div>
-                    </div>
-                    <div class="dash__tags">
-                        <span>RAG</span><span>Hybrid Search</span><span>ChromaDB</span><span>FastAPI</span><span>Streamlit</span><span>Docker</span><span>pytest</span>
-                    </div>
-                    <div class="dash__links">
-                        <a href="https://github.com/snehal201/findoc-copilot" target="_blank" rel="noopener" class="button button--ghost"><i class='bx bxl-github'></i> Code</a>
-                        <a href="https://findoc-copilot.streamlit.app/" target="_blank" rel="noopener" class="button" data-i18n="live">Live Demo</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="dashboard section" id="project_dashboards">
-            <h2 class="section-title" data-i18n="dashTitle">Project Dashboards</h2>
-
-            <div class="bd-grid dash__grid">
-
-                <div class="dash__card">
-                    <div class="dash__imgbox">
-                        <img src="assets/img/ObesityDashbord.png" alt="Obesity Prediction">
-                    </div>
-                    <h3 class="dash__title" data-i18n="p1t">Obesity Risk Prediction</h3>
-                    <p class="dash__desc" data-i18n="p1d">Interactive dashboard analysing the lifestyle factors that drive obesity risk. Filter the dataset from the sidebar to explore patterns in physical activity, eating habits and technology use.</p>
-                    <div class="dash__tags">
-                        <span>Machine Learning</span><span>Streamlit</span>
-                    </div>
-                    <div class="dash__links">
-                        <a href="https://github.com/snehal201/obesity-dashboard" target="_blank" rel="noopener" class="button button--ghost"><i class='bx bxl-github'></i> Code</a>
-                        <a href="https://obesity-dashboard-one.vercel.app/" target="_blank" rel="noopener" class="button" data-i18n="live">Live Demo</a>
-                    </div>
-                </div>
-
-                <div class="dash__card">
-                    <div class="dash__imgbox">
-                        <img src="assets/img/RentPredictor.png" alt="House Price Prediction">
-                    </div>
-                    <h3 class="dash__title" data-i18n="p2t">German Rent Predictor</h3>
-                    <p class="dash__desc" data-i18n="p2d">Random Forest regression app that estimates monthly rent for German properties from living space, rooms, state, heating type and build year, trained on ImmoScout24 listings.</p>
-                    <div class="dash__tags">
-                        <span>Random Forest</span><span>Regression</span><span>Python</span>
-                    </div>
-                    <div class="dash__links">
-                        <a href="https://github.com/snehal201/Germany_Hause_Price_Prediction_App" target="_blank" rel="noopener" class="button button--ghost"><i class='bx bxl-github'></i> Code</a>
-                        <a href="https://germany-hause-price-prediction-app-delta.vercel.app/" target="_blank" rel="noopener" class="button" data-i18n="live">Live Demo</a>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <section class="work section" id="project">
-            <h2 class="section-title" data-i18n="workTitle">Other Projects</h2>
-            <div class="work__container bd-grid">
-
-                <div class="work__card">
-                    <img src="assets/img/work_4.png" alt="Leaf Disease" class="work__img">
-                    <div class="work__content">
-                        <h3 class="work__title" data-i18n="w1t">Leaf Disease Detection</h3>
-                        <span class="work__subtitle">CNN · Deep Learning · 98% Accuracy</span>
-                        <a href="https://github.com/snehal201/Potato-Plant-leaf-Disease-Prediction" target="_blank" rel="noopener" class="work__button" data-i18n="viewCode">View Code <i class='bx bx-right-arrow-alt'></i></a>
-                    </div>
-                </div>
-
-                <div class="work__card">
-                    <img src="assets/img/ResumeSccaning.png" alt="Resume Screening" class="work__img">
-                    <div class="work__content">
-                        <h3 class="work__title" data-i18n="w2t">Resume Screening AI</h3>
-                        <span class="work__subtitle">NLP · Random Forest · TF-IDF · 90% Accuracy</span>
-                        <a href="https://github.com/snehal201/Resume-Screening-Using-Machine-Learning" target="_blank" rel="noopener" class="work__button" data-i18n="viewCode">View Code <i class='bx bx-right-arrow-alt'></i></a>
-                    </div>
-                </div>
-
-                <div class="work__card">
-                    <img src="assets/img/work_1.jpeg" alt="Stock Price Prediction" class="work__img">
-                    <div class="work__content">
-                        <h3 class="work__title" data-i18n="w3t">Google Stock Price Forecasting</h3>
-                        <span class="work__subtitle">LSTM · Prophet · Time Series</span>
-                        <a href="https://github.com/snehal201/Google-Stock-Price-Prediction" target="_blank" rel="noopener" class="work__button" data-i18n="viewCode">View Code <i class='bx bx-right-arrow-alt'></i></a>
-                    </div>
-                </div>
-
-                <div class="work__card">
-                    <img src="assets/img/work_5.jpg" alt="EV Charging" class="work__img">
-                    <div class="work__content">
-                        <h3 class="work__title" data-i18n="w4t">EV Charging in Germany</h3>
-                        <span class="work__subtitle">Data Pipeline · Analysis · Visualisation</span>
-                        <a href="https://github.com/snehal201/Electric-Vehicle-Charging-in-Germany" target="_blank" rel="noopener" class="work__button" data-i18n="viewCode">View Code <i class='bx bx-right-arrow-alt'></i></a>
-                    </div>
-                </div>
-
-                <div class="work__card">
-                    <img src="assets/img/work_3.jpg" alt="Object Tracking" class="work__img">
-                    <div class="work__content">
-                        <h3 class="work__title" data-i18n="w5t">Object Detection &amp; Tracking</h3>
-                        <span class="work__subtitle">YOLO · OpenCV · Computer Vision</span>
-                        <a href="https://github.com/snehal201/Object-Detection-and-Tracking" target="_blank" rel="noopener" class="work__button" data-i18n="viewCode">View Code <i class='bx bx-right-arrow-alt'></i></a>
-                    </div>
-                </div>
-
-                <div class="work__card">
-                    <img src="assets/img/work_5.jpg" alt="Airflow Pipeline" class="work__img">
-                    <div class="work__content">
-                        <h3 class="work__title" data-i18n="w6t">Airflow Data Pipeline</h3>
-                        <span class="work__subtitle">Apache Airflow · ETL · Automation</span>
-                        <a href="https://github.com/snehal201/Airflow_HousePrice_Prediction_Germany" target="_blank" rel="noopener" class="work__button" data-i18n="viewCode">View Code <i class='bx bx-right-arrow-alt'></i></a>
-                    </div>
-                </div>
-
-                <div class="work__card">
-                    <div class="work__img work__img--icon"><i class='bx bx-table'></i></div>
-                    <div class="work__content">
-                        <h3 class="work__title" data-i18n="w7t">Table Extraction from Images &amp; PDFs</h3>
-                        <span class="work__subtitle">OpenCV · OCR · CSV Export</span>
-                        <a href="https://github.com/snehal201/Extract-tables-from-image-pdf" target="_blank" rel="noopener" class="work__button" data-i18n="viewCode">View Code <i class='bx bx-right-arrow-alt'></i></a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="contact section" id="contact">
-            <h2 class="section-title" data-i18n="contactTitle">Contact &amp; Follow</h2>
-            <div class="contact__container bd-grid">
-                <div class="wrapper">
-                    <div class="buttons">
-                        <div class="icons"><a href="mailto:snehaltandel200@gmail.com"><i class="fab fa-google"></i></a></div>
-                        <span data-i18n="mail">Mail</span>
-                    </div>
-                    <div class="buttons">
-                        <div class="icons"><a href="https://www.linkedin.com/in/snehalkumar-tandel/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a></div>
-                        <span>LinkedIn</span>
-                    </div>
-                    <div class="buttons">
-                        <div class="icons"><a href="https://github.com/snehal201" target="_blank" rel="noopener"><i class="fab fa-github"></i></a></div>
-                        <span>GitHub</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <p class="footer__title">Snehalkumar Tandel</p>
-        <p class="footer__subtitle" data-i18n="footerSub">Data Science &amp; Machine Learning Engineer</p>
-        <div class="footer__social">
-            <a href="mailto:snehaltandel200@gmail.com" class="footer__icon"><i class='bx bxl-google'></i></a>
-            <a href="https://www.linkedin.com/in/snehalkumar-tandel/" target="_blank" rel="noopener" class="footer__icon"><i class='bx bxl-linkedin'></i></a>
-            <a href="https://github.com/snehal201" target="_blank" rel="noopener" class="footer__icon"><i class='bx bxl-github'></i></a>
+            <button class="nav__toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class='bx bx-menu'></i></button>
         </div>
-        <p data-i18n="thanks">Thank you for visiting</p>
-    </footer>
+    </nav>
+</header>
 
-    <script src="https://unpkg.com/scrollreveal"></script>
-    <script src="assets/js/main.js"></script>
+<main id="top">
 
-    <!-- ============ TYPING + LANGUAGE (self-contained) ============ -->
-    <script>
-    (function () {
-      "use strict";
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+        <div class="container hero__grid">
+            <div>
+                <span class="status"><span class="status__dot"></span><span data-i18n="status">Open to full-time roles in Germany from Feb 2027</span></span>
+                <h1 class="hero__title" data-i18n="heroTitle">I build ML and NLP systems that turn documents and data into <span class="hl">answers</span>.</h1>
+                <p class="hero__lead" data-i18n="heroLead">I'm Snehalkumar, a data scientist with 2.5+ years of industry experience in machine learning, NLP and computer vision. Right now I'm finishing my MSc in Data Science in Berlin.</p>
+                <div class="hero__cta">
+                    <a href="#work" class="btn btn--primary"><span data-i18n="ctaWork">See my work</span> <i class='bx bx-right-arrow-alt'></i></a>
+                    <a href="mailto:snehaltandel200@gmail.com" class="btn btn--ghost"><i class='bx bx-envelope'></i> <span data-i18n="ctaMail">Email me</span></a>
+                    <a href="https://www.linkedin.com/in/snehalkumar-tandel/" target="_blank" rel="noopener" class="btn btn--ghost" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://github.com/snehal201" target="_blank" rel="noopener" class="btn btn--ghost" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                </div>
+                <div class="hero__meta">
+                    <span><i class='bx bx-map'></i> <span data-i18n="metaLoc">Berlin, Germany</span></span>
+                    <span><i class='bx bx-globe'></i> <span data-i18n="metaLang">English C1 · German B2</span></span>
+                </div>
+            </div>
 
-      /* ---------- 1. TRANSLATIONS ---------- */
-      var I18N = {
-        en: {
-          hi: "Hi,", im: "I'm",
-          typed: ["Data Scientist", "ML &amp; NLP Developer", "Data Analyst"],
-          roles: "Data Scientist &nbsp;·&nbsp; Data Analyst &nbsp;·&nbsp; NLP &amp; GenAI Developer",
-          langEn: "English — Fluent", langDe: "German — B2",
-          status: "MSc Data Science student in Berlin, graduating 02/2027. Looking for full-time data science and ML roles across Germany from February 2027.",
-          skillsTitle: "Technical Skills",
-          skillsSub: "Professional Expertise",
-          skillsText: "I build end-to-end data science solutions — from data extraction and exploratory analysis through model training, deployment and interactive visualisation.",
-          sk1: "Programming &amp; Databases",
-          sk2: "Data Science &amp; Machine Learning",
-          sk3: "Visualisation &amp; BI",
-          sk4: "Cloud &amp; Data Engineering",
-          sk5: "NLP &amp; Generative AI",
-          sk6: "Computer Vision",
-          expTitle: "Experience",
-          exp1Role: "Associate Data Scientist",
-          exp1p1: "Improved classification model accuracy to <strong>98%</strong> by re-engineering the feature pipeline and tuning gradient-boosted ensembles (XGBoost, Random Forest) across five production models.",
-          exp1p2: "Cut manual reporting effort by <strong>~70%</strong> for business stakeholders by designing and shipping interactive Streamlit dashboards backed by live SQL queries.",
-          exp1p3: "Reduced data preparation time from days to <strong>under 2 hours</strong> by automating ingestion, cleaning and validation with Apache Airflow DAGs.",
-          exp1p4: "Delivered <strong>6+ end-to-end ML projects</strong> from requirement gathering to deployment by partnering with business, engineering and QA teams.",
-          exp1p5: "Automated document verification with OCR, cutting manual checking effort by <strong>40%</strong>.",
-          exp1p6: "Built and deployed computer vision models with TensorFlow and OpenCV, including real-time object detection with YOLO.",
-          exp1p7: "Analysed <strong>100,000+ customer reviews</strong> in Python, using a BeautifulSoup scraping and data pipeline I built.",
-          exp2Role: "AI & Data Science Intern",
-          exp2p0: "Forecast sales trends with ARIMA, SARIMA and SARIMAX at <strong>90% accuracy</strong>.",
-          exp2p1: "Shortened weekly analysis turnaround by <strong>40%</strong> by building reusable Python and Power BI reporting templates for the analytics team.",
-          exp2p2: "Raised baseline model performance by <strong>12%</strong> by running structured EDA, outlier treatment and cross-validated hyper-parameter searches.",
-          exp2p3: "Supported production readiness of two ML models by writing evaluation notebooks and documenting model assumptions and limitations.",
-          eduTitle: "Education",
-          edu1Role: "MSc Data Science",
-          edu1p1: "<strong>Thesis (in progress):</strong> detecting and grading diabetic retinopathy in retinal fundus images, comparing a classical preprocessing + CNN pipeline with a raw-image CNN baseline, with Grad-CAM for explainability.",
-          edu2Role: "Post Graduate Diploma in Data Science and Machine Learning",
-          edu3Role: "BSc Physics (First Class)",
-          awardsTitle: "Awards",
-          aw1t: "3rd place, All India Amazon Hackathon",
-          aw1d: "2021 · out of 360,000+ teams",
-          aw2t: "Employee of the Year",
-          aw2d: "2023 · Blue Data Consulting",
-          featTitle: "Featured Project",
-          featName: "FinDoc Copilot",
-          featSub: "Bilingual (DE/EN) question answering over annual reports and banking regulation",
-          featDesc: "A RAG assistant that answers questions about financial documents and cites the page each answer comes from. It combines BM25 and vector search (ChromaDB, multilingual-e5, reciprocal rank fusion), uses table-aware chunking with contextual headers, and runs on a local model through Ollama or on the Claude API.",
-          featM1: "hit@1, hybrid retrieval",
-          featM2: "hit@6",
-          featM3: "real annual reports, 16-question gold set",
-          dashTitle: "Project Dashboards",
-          p1t: "Obesity Risk Prediction",
-          p1d: "Interactive dashboard analysing the lifestyle factors that drive obesity risk. Filter the dataset from the sidebar to explore patterns in physical activity, eating habits and technology use.",
-          p2t: "German Rent Predictor",
-          p2d: "Random Forest regression app that estimates monthly rent for German properties from living space, rooms, state, heating type and build year, trained on ImmoScout24 listings.",
-          live: "Live Demo",
-          workTitle: "Other Projects",
-          w1t: "Leaf Disease Detection",
-          w2t: "Resume Screening AI",
-          w3t: "Google Stock Price Forecasting",
-          w4t: "EV Charging in Germany",
-          w5t: "Object Detection &amp; Tracking",
-          w6t: "Airflow Data Pipeline",
-          w7t: "Table Extraction from Images &amp; PDFs",
-          viewCode: "View Code <i class='bx bx-right-arrow-alt'></i>",
-          contactTitle: "Contact &amp; Follow",
-          mail: "Mail",
-          footerSub: "Data Science &amp; Machine Learning Engineer",
-          thanks: "Thank you for visiting"
-        },
-        de: {
-          hi: "Hallo,", im: "ich bin",
-          typed: ["Data Scientist", "ML- &amp; NLP-Entwickler", "Datenanalyst"],
-          roles: "Data Scientist &nbsp;·&nbsp; Datenanalyst &nbsp;·&nbsp; NLP- &amp; GenAI-Entwickler",
-          langEn: "Englisch — Fließend", langDe: "Deutsch — B2",
-          status: "Masterstudent Data Science in Berlin, Abschluss 02/2027. Ich suche ab Februar 2027 eine Vollzeitstelle in Data Science oder Machine Learning, deutschlandweit.",
-          skillsTitle: "Technische Kenntnisse",
-          skillsSub: "Fachliche Expertise",
-          skillsText: "Ich entwickle durchgängige Data-Science-Lösungen — von der Datenextraktion und explorativen Analyse über das Modelltraining bis hin zu Deployment und interaktiver Visualisierung.",
-          sk1: "Programmierung &amp; Datenbanken",
-          sk2: "Data Science &amp; Maschinelles Lernen",
-          sk3: "Visualisierung &amp; BI",
-          sk4: "Cloud &amp; Data Engineering",
-          sk5: "NLP &amp; Generative KI",
-          sk6: "Computer Vision",
-          expTitle: "Berufserfahrung",
-          exp1Role: "Associate Data Scientist",
-          exp1p1: "Klassifikationsgenauigkeit auf <strong>98%</strong> gesteigert durch Neugestaltung der Feature-Pipeline und Tuning von Gradient-Boosting-Modellen (XGBoost, Random Forest) in fünf Produktivmodellen.",
-          exp1p2: "Manuellen Reporting-Aufwand um <strong>ca. 70%</strong> reduziert durch Konzeption und Bereitstellung interaktiver Streamlit-Dashboards auf Basis von Live-SQL-Abfragen.",
-          exp1p3: "Datenaufbereitungszeit von Tagen auf <strong>unter 2 Stunden</strong> verkürzt durch Automatisierung von Ingestion, Bereinigung und Validierung mit Apache-Airflow-DAGs.",
-          exp1p4: "<strong>6+ End-to-End-ML-Projekte</strong> von der Anforderungsaufnahme bis zum Deployment umgesetzt in Zusammenarbeit mit Fachbereich, Engineering und QA.",
-          exp1p5: "Dokumentenprüfung mit OCR automatisiert und den manuellen Prüfaufwand um <strong>40%</strong> gesenkt.",
-          exp1p6: "Computer-Vision-Modelle mit TensorFlow und OpenCV entwickelt und deployt, darunter Echtzeit-Objekterkennung mit YOLO.",
-          exp1p7: "<strong>Über 100.000 Kundenbewertungen</strong> in Python analysiert, mit einer selbst gebauten BeautifulSoup-Scraping- und Datenpipeline.",
-          exp2Role: "Praktikant AI & Data Science",
-          exp2p0: "Umsatztrends mit ARIMA, SARIMA und SARIMAX prognostiziert, mit <strong>90% Genauigkeit</strong>.",
-          exp2p1: "Wöchentliche Analysedauer um <strong>40%</strong> verkürzt durch wiederverwendbare Python- und Power-BI-Reporting-Vorlagen für das Analytics-Team.",
-          exp2p2: "Basismodell-Performance um <strong>12%</strong> verbessert durch strukturierte EDA, Ausreißerbehandlung und kreuzvalidierte Hyperparameter-Suche.",
-          exp2p3: "Produktionsreife von zwei ML-Modellen unterstützt durch Evaluations-Notebooks sowie Dokumentation von Modellannahmen und -grenzen.",
-          eduTitle: "Ausbildung",
-          edu1Role: "MSc Data Science",
-          edu1p1: "<strong>Masterarbeit (in Arbeit):</strong> Erkennung und Graduierung diabetischer Retinopathie in Fundusbildern der Netzhaut. Verglichen werden eine klassische Vorverarbeitung + CNN und ein CNN auf Rohbildern, mit Grad-CAM zur Erklärbarkeit.",
-          edu2Role: "Post Graduate Diploma in Data Science and Machine Learning",
-          edu3Role: "BSc Physik (First Class)",
-          awardsTitle: "Auszeichnungen",
-          aw1t: "3. Platz, All India Amazon Hackathon",
-          aw1d: "2021 · von über 360.000 Teams",
-          aw2t: "Mitarbeiter des Jahres",
-          aw2d: "2023 · Blue Data Consulting",
-          featTitle: "Ausgewähltes Projekt",
-          featName: "FinDoc Copilot",
-          featSub: "Zweisprachige (DE/EN) Fragebeantwortung zu Geschäftsberichten und Bankenregulierung",
-          featDesc: "Ein RAG-Assistent, der Fragen zu Finanzdokumenten beantwortet und zu jeder Antwort die Quellseite angibt. Er kombiniert BM25 mit Vektorsuche (ChromaDB, multilingual-e5, Reciprocal Rank Fusion), nutzt tabellenbewusstes Chunking mit Kontext-Headern und läuft lokal über Ollama oder mit der Claude API.",
-          featM1: "hit@1, hybride Suche",
-          featM2: "hit@6",
-          featM3: "echte Geschäftsberichte, 16 Testfragen",
-          dashTitle: "Projekt-Dashboards",
-          p1t: "Adipositas-Risikovorhersage",
-          p1d: "Interaktives Dashboard zur Analyse der Lebensstilfaktoren, die das Adipositas-Risiko beeinflussen. Über die Seitenleiste lassen sich Muster in Bewegung, Ernährung und Technologienutzung untersuchen.",
-          p2t: "Mietpreis-Vorhersage Deutschland",
-          p2d: "Random-Forest-Regressions-App, die die Monatsmiete deutscher Wohnungen anhand von Wohnfläche, Zimmerzahl, Bundesland, Heizungsart und Baujahr schätzt, trainiert auf ImmoScout24-Inseraten.",
-          live: "Live-Demo",
-          workTitle: "Weitere Projekte",
-          w1t: "Blattkrankheits-Erkennung",
-          w2t: "KI-Lebenslauf-Screening",
-          w3t: "Google-Aktienkurs-Prognose",
-          w4t: "E-Ladeinfrastruktur in Deutschland",
-          w5t: "Objekterkennung &amp; -verfolgung",
-          w6t: "Airflow-Datenpipeline",
-          w7t: "Tabellenextraktion aus Bildern &amp; PDFs",
-          viewCode: "Code ansehen <i class='bx bx-right-arrow-alt'></i>",
-          contactTitle: "Kontakt &amp; Folgen",
-          mail: "E-Mail",
-          footerSub: "Data Science &amp; Machine Learning Engineer",
-          thanks: "Danke für Ihren Besuch"
-        }
-      };
+            <div class="console reveal" aria-label="Example search in FinDoc Copilot">
+                <div class="console__bar"><span></span><span></span><span></span><em>findoc-copilot · hybrid search</em></div>
+                <div class="console__body">
+                    <div><span class="c-prompt">›</span> <span class="c-key">search</span> <span class="c-str">"maximum loan-to-value for residential real estate"</span></div>
+                    <div class="c-dim">BM25 + multilingual-e5 · reciprocal rank fusion · top 6</div>
+                    <div class="c-hit">
+                        <span class="c-tag">[1] credit-policy · p.2</span><br>
+                        <b>The maximum loan-to-value (LTV) ratio is 80 percent of the lending value.</b>
+                    </div>
+                    <div class="c-hit">
+                        <span class="c-tag">[2] credit-policy</span><br>
+                        Loans above EUR 5 million: approval by the Credit Committee …
+                    </div>
+                    <div class="c-dim" style="margin-top:.7rem">hit@1 on 16 gold questions: 0.19 → <span class="c-str">0.56</span></div>
+                </div>
+            </div>
+        </div>
 
-      /* ---------- 2. TYPING EFFECT ---------- */
-      var elText   = document.getElementById("typed-text");
-      var elCursor = document.getElementById("typed-cursor");
-      var words = [], wordIdx = 0, charIdx = 0, deleting = false, timer = null;
+        <div class="container" style="margin-top:64px">
+            <div class="stats reveal">
+                <div class="stat"><div class="stat__num">2.5<small>+</small></div><div class="stat__label" data-i18n="st1">years building ML in industry</div></div>
+                <div class="stat"><div class="stat__num">6<small>+</small></div><div class="stat__label" data-i18n="st2">ML projects delivered end to end</div></div>
+                <div class="stat"><div class="stat__num">98<small>%</small></div><div class="stat__label" data-i18n="st3">accuracy across 5 production models</div></div>
+                <div class="stat"><div class="stat__num">3<small data-i18n="st4s">rd</small></div><div class="stat__label" data-i18n="st4">of 360,000+ teams, Amazon Hackathon</div></div>
+            </div>
+        </div>
+    </section>
 
-      // SPEEDS — increase these numbers to slow the animation down
-      var TYPE_SPEED   = 60;   // ms per character while typing
-      var ERASE_SPEED  = 30;    // ms per character while deleting
-      var HOLD_FULL    = 1800;  // pause once a word is fully typed
-      var HOLD_EMPTY   = 200;   // pause before the next word starts
+    <!-- ================= SELECTED WORK ================= -->
+    <section class="section section--soft" id="work">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow" data-i18n="workEyebrow">Selected work</span>
+                <h2 data-i18n="workTitle">Projects you can try in the browser</h2>
+                <p data-i18n="workLead">Three projects with live demos: what the problem was, how I approached it and what came out of it.</p>
+            </div>
 
-      function decode(s) { var d = document.createElement("textarea"); d.innerHTML = s; return d.value; }
+            <div class="cases">
+                <!-- FinDoc -->
+                <article class="case reveal">
+                    <div class="case__media">
+                        <div class="case__shot"><img src="assets/img/findoc.jpg" alt="FinDoc Copilot demo showing retrieved passages with document and page" loading="lazy"></div>
+                    </div>
+                    <div class="case__body">
+                        <div class="case__kicker">
+                            <span class="badge badge--accent" data-i18n="bFeatured">Featured</span>
+                            <span class="badge">NLP · RAG</span>
+                            <span class="badge badge--live"><i class='bx bx-radio-circle-marked'></i> <span data-i18n="bLive">Live demo</span></span>
+                        </div>
+                        <h3 class="case__title">FinDoc Copilot</h3>
+                        <p class="case__sub" data-i18n="c1sub">Ask questions about annual reports and banking rules in German or English, and see the exact page every answer comes from.</p>
+                        <ul class="case__steps">
+                            <li><strong data-i18n="lblProblem">Problem</strong><span data-i18n="c1p">Analysts spend a lot of time searching long annual reports and regulatory documents, and general chatbots answer without showing a source.</span></li>
+                            <li><strong data-i18n="lblApproach">Approach</strong><span data-i18n="c1a">Hybrid retrieval that fuses BM25 with multilingual-e5 vectors in ChromaDB, table-aware chunking with section headers, and finance synonym expansion. Answers come from a local LLM (Ollama) or the Claude API.</span></li>
+                            <li><strong data-i18n="lblResult">Result</strong><span data-i18n="c1r">On 10 real annual reports and a 16-question gold set, the right passage ranks first almost three times as often as before.</span></li>
+                        </ul>
+                        <div class="metrics">
+                            <div class="metric"><b>0.19 → 0.56</b><span>hit@1</span></div>
+                            <div class="metric"><b>0.44 → 0.69</b><span>hit@6</span></div>
+                            <div class="metric"><b>0.29 → 0.63</b><span>MRR</span></div>
+                        </div>
+                        <div class="stack"><span>Python</span><span>ChromaDB</span><span>sentence-transformers</span><span>BM25</span><span>FastAPI</span><span>Streamlit</span><span>Docker</span><span>pytest</span></div>
+                        <div class="case__links">
+                            <a class="btn btn--primary btn--sm" href="https://findoc-copilot.streamlit.app/" target="_blank" rel="noopener"><i class='bx bx-play-circle'></i> <span data-i18n="tryDemo">Try the demo</span></a>
+                            <a class="btn btn--ghost btn--sm" href="https://github.com/snehal201/findoc-copilot" target="_blank" rel="noopener"><i class='bx bxl-github'></i> <span data-i18n="code">Code</span></a>
+                        </div>
+                    </div>
+                </article>
 
-      function tick() {
-        var word = words[wordIdx] || "";
-        if (!deleting) {
-          charIdx++;
-          elText.textContent = word.slice(0, charIdx);
-          if (elCursor) elCursor.classList.add("typing");
-          if (charIdx === word.length) {
-            deleting = true;
-            if (elCursor) elCursor.classList.remove("typing");
-            timer = setTimeout(tick, HOLD_FULL);
-            return;
-          }
-          timer = setTimeout(tick, TYPE_SPEED);
-        } else {
-          charIdx--;
-          elText.textContent = word.slice(0, charIdx);
-          if (charIdx === 0) {
-            deleting = false;
-            wordIdx = (wordIdx + 1) % words.length;
-            timer = setTimeout(tick, HOLD_EMPTY);
-            return;
-          }
-          timer = setTimeout(tick, ERASE_SPEED);
-        }
-      }
+                <!-- Rent predictor -->
+                <article class="case case--flip reveal">
+                    <div class="case__media">
+                        <div class="case__shot"><img src="assets/img/RentPredictor.png" alt="German Rent Predictor web app form" loading="lazy"></div>
+                    </div>
+                    <div class="case__body">
+                        <div class="case__kicker">
+                            <span class="badge">ML · Regression</span>
+                            <span class="badge badge--live"><i class='bx bx-radio-circle-marked'></i> <span data-i18n="bLive">Live demo</span></span>
+                        </div>
+                        <h3 class="case__title" data-i18n="c2t">German Rent Predictor</h3>
+                        <p class="case__sub" data-i18n="c2sub">Estimates the monthly rent of a German flat from a few details about it.</p>
+                        <ul class="case__steps">
+                            <li><strong data-i18n="lblProblem">Problem</strong><span data-i18n="c2p">Rents vary a lot by state, size and building age, so it is hard to tell whether an asking rent is fair.</span></li>
+                            <li><strong data-i18n="lblApproach">Approach</strong><span data-i18n="c2a">A Random Forest regressor trained on ImmoScout24 listings, using living space, rooms, state, heating type and build year.</span></li>
+                            <li><strong data-i18n="lblResult">Result</strong><span data-i18n="c2r">A public web app on Vercel: enter a flat and get a rent estimate in seconds.</span></li>
+                        </ul>
+                        <div class="stack"><span>Python</span><span>scikit-learn</span><span>pandas</span><span>Random Forest</span><span>Vercel</span></div>
+                        <div class="case__links">
+                            <a class="btn btn--primary btn--sm" href="https://germany-hause-price-prediction-app-delta.vercel.app/" target="_blank" rel="noopener"><i class='bx bx-play-circle'></i> <span data-i18n="tryDemo">Try the demo</span></a>
+                            <a class="btn btn--ghost btn--sm" href="https://github.com/snehal201/Germany_Hause_Price_Prediction_App" target="_blank" rel="noopener"><i class='bx bxl-github'></i> <span data-i18n="code">Code</span></a>
+                        </div>
+                    </div>
+                </article>
 
-      function startTyping(list) {
-        clearTimeout(timer);
-        words = list.map(decode);
-        wordIdx = 0; charIdx = 0; deleting = false;
-        if (elText) elText.textContent = "";
-        tick();
-      }
+                <!-- Obesity dashboard -->
+                <article class="case reveal">
+                    <div class="case__media">
+                        <div class="case__shot"><img src="assets/img/ObesityDashbord.png" alt="Obesity data analysis dashboard with charts and filters" loading="lazy"></div>
+                    </div>
+                    <div class="case__body">
+                        <div class="case__kicker">
+                            <span class="badge">Analytics · Dashboard</span>
+                            <span class="badge badge--live"><i class='bx bx-radio-circle-marked'></i> <span data-i18n="bLive">Live demo</span></span>
+                        </div>
+                        <h3 class="case__title" data-i18n="c3t">Obesity Risk Dashboard</h3>
+                        <p class="case__sub" data-i18n="c3sub">An interactive look at how physical activity, eating habits and technology use relate to obesity levels.</p>
+                        <ul class="case__steps">
+                            <li><strong data-i18n="lblProblem">Problem</strong><span data-i18n="c3p">Survey data with many lifestyle variables is hard to explore in static tables and one-off charts.</span></li>
+                            <li><strong data-i18n="lblApproach">Approach</strong><span data-i18n="c3a">EDA in Python, then a dashboard with Plotly charts, filters for gender and age, and tabs for distribution, activity and food &amp; tech habits.</span></li>
+                            <li><strong data-i18n="lblResult">Result</strong><span data-i18n="c3r">A live dashboard that anyone can filter and explore in the browser.</span></li>
+                        </ul>
+                        <div class="stack"><span>Python</span><span>pandas</span><span>Plotly</span><span>Streamlit</span><span>EDA</span></div>
+                        <div class="case__links">
+                            <a class="btn btn--primary btn--sm" href="https://obesity-dashboard-one.vercel.app/" target="_blank" rel="noopener"><i class='bx bx-play-circle'></i> <span data-i18n="tryDemo">Try the demo</span></a>
+                            <a class="btn btn--ghost btn--sm" href="https://github.com/snehal201/obesity-dashboard" target="_blank" rel="noopener"><i class='bx bxl-github'></i> <span data-i18n="code">Code</span></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
 
-      /* ---------- 3. APPLY LANGUAGE ---------- */
-      function applyLanguage(lang) {
-        var dict = I18N[lang] || I18N.en;
+    <!-- ================= MORE PROJECTS ================= -->
+    <section class="section" id="projects">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow" data-i18n="moreEyebrow">More projects</span>
+                <h2 data-i18n="moreTitle">Smaller builds and experiments</h2>
+            </div>
 
-        document.querySelectorAll("[data-i18n]").forEach(function (node) {
-          var key = node.getAttribute("data-i18n");
-          if (dict[key] !== undefined) node.innerHTML = dict[key];
-        });
+            <div class="filters reveal" role="group" aria-label="Filter projects">
+                <button class="filter is-on" data-filter="all" data-i18n="fAll">All</button>
+                <button class="filter" data-filter="nlp">NLP</button>
+                <button class="filter" data-filter="cv">Computer Vision</button>
+                <button class="filter" data-filter="de">Data Engineering</button>
+                <button class="filter" data-filter="ml">Machine Learning</button>
+            </div>
 
-        document.documentElement.lang = lang;
+            <div class="grid">
+                <article class="card reveal" data-cat="cv">
+                    <div class="card__icon card__icon--cv"><i class='bx bx-leaf'></i></div>
+                    <h3 data-i18n="g1t">Leaf Disease Detection</h3>
+                    <p data-i18n="g1d">A CNN that spots disease in potato leaf images with 98% accuracy.</p>
+                    <div class="card__foot"><span class="card__tags">CNN · TensorFlow</span><a class="card__link" href="https://github.com/snehal201/Potato-Plant-leaf-Disease-Prediction" target="_blank" rel="noopener"><span data-i18n="code">Code</span> <i class='bx bx-right-arrow-alt'></i></a></div>
+                </article>
+                <article class="card reveal" data-cat="cv">
+                    <div class="card__icon card__icon--cv"><i class='bx bx-video'></i></div>
+                    <h3 data-i18n="g2t">Object Detection &amp; Tracking</h3>
+                    <p data-i18n="g2d">Real-time detection and tracking of objects in video with YOLO and OpenCV.</p>
+                    <div class="card__foot"><span class="card__tags">YOLO · OpenCV</span><a class="card__link" href="https://github.com/snehal201/Object-Detection-and-Tracking" target="_blank" rel="noopener"><span data-i18n="code">Code</span> <i class='bx bx-right-arrow-alt'></i></a></div>
+                </article>
+                <article class="card reveal" data-cat="cv">
+                    <div class="card__icon card__icon--cv"><i class='bx bx-table'></i></div>
+                    <h3 data-i18n="g3t">Table Extraction from Images &amp; PDFs</h3>
+                    <p data-i18n="g3d">Finds tables in scanned images and PDFs with OpenCV, reads them with OCR and exports clean CSV.</p>
+                    <div class="card__foot"><span class="card__tags">OpenCV · OCR</span><a class="card__link" href="https://github.com/snehal201/Extract-tables-from-image-pdf" target="_blank" rel="noopener"><span data-i18n="code">Code</span> <i class='bx bx-right-arrow-alt'></i></a></div>
+                </article>
+                <article class="card reveal" data-cat="nlp">
+                    <div class="card__icon"><i class='bx bx-file-find'></i></div>
+                    <h3 data-i18n="g4t">Resume Screening</h3>
+                    <p data-i18n="g4d">Sorts resumes into job categories with TF-IDF features and a Random Forest, at 90% accuracy.</p>
+                    <div class="card__foot"><span class="card__tags">NLP · scikit-learn</span><a class="card__link" href="https://github.com/snehal201/Resume-Screening-Using-Machine-Learning" target="_blank" rel="noopener"><span data-i18n="code">Code</span> <i class='bx bx-right-arrow-alt'></i></a></div>
+                </article>
+                <article class="card reveal" data-cat="de">
+                    <div class="card__icon card__icon--de"><i class='bx bx-git-merge'></i></div>
+                    <h3 data-i18n="g5t">Airflow ETL Pipeline</h3>
+                    <p data-i18n="g5d">Airflow DAGs that ingest, clean and validate German rental data, running in Docker Compose.</p>
+                    <div class="card__foot"><span class="card__tags">Airflow · Docker</span><a class="card__link" href="https://github.com/snehal201/Airflow_HousePrice_Prediction_Germany" target="_blank" rel="noopener"><span data-i18n="code">Code</span> <i class='bx bx-right-arrow-alt'></i></a></div>
+                </article>
+                <article class="card reveal" data-cat="de">
+                    <div class="card__icon card__icon--de"><i class='bx bx-car'></i></div>
+                    <h3 data-i18n="g6t">EV Charging in Germany</h3>
+                    <p data-i18n="g6d">A data pipeline and Power BI report on how EV charging infrastructure is spread across Germany.</p>
+                    <div class="card__foot"><span class="card__tags">Pipeline · Power BI</span><a class="card__link" href="https://github.com/snehal201/Electric-Vehicle-Charging-in-Germany" target="_blank" rel="noopener"><span data-i18n="code">Code</span> <i class='bx bx-right-arrow-alt'></i></a></div>
+                </article>
+                <article class="card reveal" data-cat="ml">
+                    <div class="card__icon card__icon--ml"><i class='bx bx-trending-up'></i></div>
+                    <h3 data-i18n="g7t">Stock Price Forecasting</h3>
+                    <p data-i18n="g7d">Compares LSTM and Prophet models for forecasting Google's share price.</p>
+                    <div class="card__foot"><span class="card__tags">LSTM · Prophet</span><a class="card__link" href="https://github.com/snehal201/Google-Stock-Price-Prediction" target="_blank" rel="noopener"><span data-i18n="code">Code</span> <i class='bx bx-right-arrow-alt'></i></a></div>
+                </article>
+            </div>
+        </div>
+    </section>
 
-        document.querySelectorAll(".lang-btn").forEach(function (b) {
-          b.classList.toggle("lang-on", b.getAttribute("data-lang") === lang);
-        });
+    <!-- ================= ABOUT ================= -->
+    <section class="section section--soft" id="about">
+        <div class="container about">
+            <aside class="about__card reveal">
+                <div class="about__mono">ST</div>
+                <div class="about__name">Snehalkumar Tandel</div>
+                <div class="about__role" data-i18n="aboutRole">Data Scientist · ML, NLP &amp; Computer Vision</div>
+                <ul class="facts">
+                    <li><i class='bx bx-map'></i><span data-i18n="f1">Berlin, open to relocating anywhere in Germany</span></li>
+                    <li><i class='bx bx-book-open'></i><span data-i18n="f2">MSc Data Science, graduating 02/2027</span></li>
+                    <li><i class='bx bx-globe'></i><span data-i18n="f3">English (C1) · German (B2)</span></li>
+                    <li><i class='bx bx-briefcase'></i><span data-i18n="f4">Available full-time from February 2027</span></li>
+                </ul>
+            </aside>
 
-        try { localStorage.setItem("siteLang", lang); } catch (e) {}
+            <div class="reveal">
+                <span class="eyebrow" data-i18n="aboutEyebrow">About me</span>
+                <div class="section-head" style="margin-bottom:24px"><h2 data-i18n="aboutTitle">From physics to data science</h2></div>
+                <div class="about__text">
+                    <p data-i18n="ab1">I studied physics before moving into data science, and I still work the same way: start with the data, test an idea, and measure whether it actually helped.</p>
+                    <p data-i18n="ab2">At Blue Data Consulting in Surat, India, I spent nearly three years building ML, NLP and computer vision solutions, from scraping pipelines and OCR document checks to dashboards that replaced manual reporting. In 2023 I was named Employee of the Year.</p>
+                    <p data-i18n="ab3">Since 2024 I've been doing my MSc in Data Science in Berlin. My thesis looks at detecting and grading diabetic retinopathy in retinal images, and alongside my studies I build projects like FinDoc Copilot to go deeper into retrieval and LLM systems.</p>
+                </div>
 
-        startTyping(dict.typed);
-      }
+                <div class="sub-title" data-i18n="eduTitle">Education</div>
+                <div class="edu">
+                    <div class="edu__item"><div><h4 data-i18n="e1t">MSc Data Science</h4><p>University of Europe for Applied Sciences, Potsdam</p></div><span class="edu__date">2024 — 2027</span></div>
+                    <div class="edu__item"><div><h4>PG Diploma, Data Science &amp; Machine Learning</h4><p>Rashtriya Raksha University, India</p></div><span class="edu__date">2020 — 2021</span></div>
+                    <div class="edu__item"><div><h4 data-i18n="e3t">BSc Physics, First Class</h4><p>Veer Narmad South Gujarat University, India</p></div><span class="edu__date">2017 — 2020</span></div>
+                </div>
 
-      /* ---------- 4. WIRE UP ---------- */
-      document.querySelectorAll(".lang-btn").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          applyLanguage(this.getAttribute("data-lang"));
-        });
+                <div class="sub-title" data-i18n="awTitle">Awards</div>
+                <div class="awards">
+                    <div class="award"><i class='bx bx-trophy'></i><div><b data-i18n="aw1">3rd place, All India Amazon Hackathon</b><span data-i18n="aw1d">2021 · out of 360,000+ teams</span></div></div>
+                    <div class="award"><i class='bx bx-medal'></i><div><b data-i18n="aw2">Employee of the Year</b><span>2023 · Blue Data Consulting</span></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section" id="experience">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow" data-i18n="expEyebrow">Experience</span>
+                <h2 data-i18n="expTitle">Where I've worked</h2>
+            </div>
+
+            <div class="jobs">
+                <article class="job reveal">
+                    <div><div class="job__when">03/2022 — 08/2024</div><div class="job__where">Surat, India</div></div>
+                    <div>
+                        <h3>Associate Data Scientist</h3>
+                        <div class="job__company">Blue Data Consulting Pvt Ltd</div>
+                        <p class="job__summary" data-i18n="j1s">Built and shipped ML, NLP and computer vision solutions end to end, working with business, engineering and QA teams from data collection to deployed models and dashboards.</p>
+                        <div class="chips">
+                            <span class="chip" data-i18n="j1c1"><b>98%</b> accuracy across 5 production models</span>
+                            <span class="chip" data-i18n="j1c2"><b>~70%</b> less manual reporting with Streamlit dashboards</span>
+                            <span class="chip" data-i18n="j1c3"><b>Days → under 2 h</b> data prep with Airflow</span>
+                            <span class="chip" data-i18n="j1c4"><b>40%</b> less manual checking with OCR</span>
+                            <span class="chip chip--star" data-i18n="j1c5"><b>★</b> Employee of the Year 2023</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="job reveal">
+                    <div><div class="job__when">11/2021 — 02/2022</div><div class="job__where">Surat, India</div></div>
+                    <div>
+                        <h3 data-i18n="j2t">AI &amp; Data Science Intern</h3>
+                        <div class="job__company">Blue Data Consulting Pvt Ltd</div>
+                        <p class="job__summary" data-i18n="j2s">Forecasting, EDA and reporting work that fed into two production ML models.</p>
+                        <div class="chips">
+                            <span class="chip" data-i18n="j2c1"><b>90%</b> sales forecast accuracy (ARIMA, SARIMAX)</span>
+                            <span class="chip" data-i18n="j2c2"><b>40%</b> faster weekly analysis</span>
+                            <span class="chip" data-i18n="j2c3"><b>+12%</b> baseline model performance</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <p class="note reveal" data-i18n="expNote">The full story, with all projects and tools, is on <a href="https://www.linkedin.com/in/snehalkumar-tandel/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+        </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section section--soft" id="skills">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow" data-i18n="skEyebrow">Skills</span>
+                <h2 data-i18n="skTitle">Tools I use</h2>
+                <p data-i18n="skLead">Highlighted tags are the ones I use most.</p>
+            </div>
+            <div class="skills">
+                <div class="skill reveal"><div class="skill__head"><i class='bx bx-code-alt'></i><h3 data-i18n="sk1">Languages &amp; data</h3></div>
+                    <div class="tags"><span class="strong">Python</span><span class="strong">SQL</span><span>pandas</span><span>NumPy</span><span>MySQL</span><span>MongoDB</span><span>R (basic)</span></div></div>
+                <div class="skill reveal"><div class="skill__head"><i class='bx bx-line-chart'></i><h3 data-i18n="sk2">Machine learning</h3></div>
+                    <div class="tags"><span class="strong">scikit-learn</span><span class="strong">XGBoost</span><span>Random Forest</span><span>PyTorch</span><span>TensorFlow</span><span>Keras</span><span>ARIMA · Prophet · LSTM</span></div></div>
+                <div class="skill reveal"><div class="skill__head"><i class='bx bx-brain'></i><h3 data-i18n="sk3">NLP &amp; GenAI</h3></div>
+                    <div class="tags"><span class="strong">RAG</span><span class="strong">Hybrid search</span><span>Transformers</span><span>BERT</span><span>Hugging Face</span><span>ChromaDB</span><span>Ollama</span><span>Claude API</span><span>spaCy</span><span>NLTK</span></div></div>
+                <div class="skill reveal"><div class="skill__head"><i class='bx bx-scan'></i><h3 data-i18n="sk4">Computer vision</h3></div>
+                    <div class="tags"><span class="strong">OpenCV</span><span>YOLO</span><span>CNNs</span><span>OCR</span><span>Object detection</span></div></div>
+                <div class="skill reveal"><div class="skill__head"><i class='bx bx-data'></i><h3 data-i18n="sk5">Data engineering &amp; deployment</h3></div>
+                    <div class="tags"><span class="strong">Airflow</span><span class="strong">Docker</span><span>Spark / PySpark</span><span>dbt</span><span>FastAPI</span><span>Kubernetes</span><span>AWS</span><span>Azure</span><span>Git</span></div></div>
+                <div class="skill reveal"><div class="skill__head"><i class='bx bx-bar-chart-alt-2'></i><h3 data-i18n="sk6">Visualisation &amp; BI</h3></div>
+                    <div class="tags"><span class="strong">Power BI</span><span class="strong">Streamlit</span><span>Plotly</span><span>Tableau</span><span>Matplotlib</span><span>Seaborn</span></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="contact reveal">
+                <div class="contact__grid">
+                    <div>
+                        <span class="eyebrow" style="color:#ff8a8b" data-i18n="ctEyebrow">Contact</span>
+                        <h2 data-i18n="ctTitle">Let's talk about your data problem.</h2>
+                        <p data-i18n="ctLead">I'm looking for a full-time data science or ML role in Germany from February 2027. Email is the quickest way to reach me.</p>
+                        <div class="contact__cta">
+                            <a href="mailto:snehaltandel200@gmail.com" class="btn btn--light"><i class='bx bx-envelope'></i> <span data-i18n="ctaMail">Email me</span></a>
+                            <a href="https://www.linkedin.com/in/snehalkumar-tandel/" target="_blank" rel="noopener" class="btn btn--outline-light"><i class='bx bxl-linkedin'></i> LinkedIn</a>
+                        </div>
+                    </div>
+                    <div class="contact__list">
+                        <a class="contact__item" href="mailto:snehaltandel200@gmail.com"><i class='bx bx-envelope'></i><div><small>Email</small><span>snehaltandel200@gmail.com</span></div></a>
+                        <a class="contact__item" href="https://www.linkedin.com/in/snehalkumar-tandel/" target="_blank" rel="noopener"><i class='bx bxl-linkedin'></i><div><small>LinkedIn</small><span>in/snehalkumar-tandel</span></div></a>
+                        <a class="contact__item" href="https://github.com/snehal201" target="_blank" rel="noopener"><i class='bx bxl-github'></i><div><small>GitHub</small><span>github.com/snehal201</span></div></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container footer__row">
+        <span>© 2026 Snehalkumar Tandel · <span data-i18n="footer">Berlin, Germany</span></span>
+        <div class="footer__social">
+            <a href="mailto:snehaltandel200@gmail.com" aria-label="Email"><i class='bx bx-envelope'></i></a>
+            <a href="https://www.linkedin.com/in/snehalkumar-tandel/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+            <a href="https://github.com/snehal201" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+        </div>
+    </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- German translations (English is the HTML itself) ---------- */
+  var DE = {
+    navWork: "Projekte", navAbout: "Über mich", navExp: "Erfahrung", navSkills: "Skills", navContact: "Kontakt",
+    status: "Offen für Vollzeitstellen in Deutschland ab Feb. 2027",
+    heroTitle: "Ich baue ML- und NLP-Systeme, die aus Daten <span class=\"hl\">Antworten</span> machen.",
+    heroLead: "Ich bin Snehalkumar, Data Scientist mit über 2,5 Jahren Berufserfahrung in Machine Learning, NLP und Computer Vision. Zurzeit schließe ich meinen MSc in Data Science in Berlin ab.",
+    ctaWork: "Meine Projekte", ctaMail: "E-Mail schreiben",
+    metaLoc: "Berlin, Deutschland", metaLang: "Englisch C1 · Deutsch B2",
+    st1: "Jahre ML-Praxis in der Industrie", st2: "ML-Projekte von Anfang bis Ende umgesetzt",
+    st3: "Genauigkeit über 5 Produktivmodelle", st4s: ".", st4: "Platz von über 360.000 Teams, Amazon Hackathon",
+    workEyebrow: "Ausgewählte Projekte", workTitle: "Projekte zum Ausprobieren im Browser",
+    workLead: "Drei Projekte mit Live-Demo: was das Problem war, wie ich es angegangen bin und was dabei herauskam.",
+    bFeatured: "Highlight", bLive: "Live-Demo",
+    lblProblem: "Problem", lblApproach: "Ansatz", lblResult: "Ergebnis",
+    c1sub: "Fragen zu Geschäftsberichten und Bankvorschriften auf Deutsch oder Englisch stellen und zu jeder Antwort die genaue Seite sehen.",
+    c1p: "Analysten verbringen viel Zeit mit der Suche in langen Geschäftsberichten und Regulierungstexten, und allgemeine Chatbots antworten ohne Quelle.",
+    c1a: "Hybride Suche, die BM25 mit multilingual-e5-Vektoren in ChromaDB kombiniert, tabellenbewusstes Chunking mit Abschnittsüberschriften und Erweiterung um Finanz-Synonyme. Die Antworten kommen von einem lokalen LLM (Ollama) oder der Claude API.",
+    c1r: "Auf 10 echten Geschäftsberichten mit 16 Testfragen steht die richtige Textstelle fast dreimal so oft an erster Stelle wie vorher.",
+    tryDemo: "Demo ausprobieren", code: "Code",
+    c2t: "Mietpreis-Vorhersage Deutschland",
+    c2sub: "Schätzt die Monatsmiete einer Wohnung in Deutschland aus wenigen Angaben.",
+    c2p: "Mieten schwanken stark nach Bundesland, Größe und Baujahr. Ob eine Miete fair ist, lässt sich schwer einschätzen.",
+    c2a: "Ein Random-Forest-Regressor, trainiert auf ImmoScout24-Inseraten, mit Wohnfläche, Zimmerzahl, Bundesland, Heizungsart und Baujahr als Merkmalen.",
+    c2r: "Eine öffentliche Web-App auf Vercel: Wohnung eingeben und in Sekunden eine Mietschätzung erhalten.",
+    c3t: "Adipositas-Dashboard",
+    c3sub: "Ein interaktiver Blick darauf, wie Bewegung, Ernährung und Techniknutzung mit Adipositas zusammenhängen.",
+    c3p: "Umfragedaten mit vielen Lebensstil-Variablen lassen sich in statischen Tabellen und Einzelgrafiken schwer erkunden.",
+    c3a: "EDA in Python, danach ein Dashboard mit Plotly-Grafiken, Filtern für Geschlecht und Alter sowie Tabs für Verteilung, Bewegung und Ernährung &amp; Technik.",
+    c3r: "Ein Live-Dashboard, das jeder im Browser filtern und erkunden kann.",
+    moreEyebrow: "Weitere Projekte", moreTitle: "Kleinere Projekte und Experimente", fAll: "Alle",
+    g1t: "Erkennung von Blattkrankheiten", g1d: "Ein CNN, das Krankheiten auf Bildern von Kartoffelblättern mit 98 % Genauigkeit erkennt.",
+    g2t: "Objekterkennung &amp; -verfolgung", g2d: "Objekte in Videos in Echtzeit mit YOLO und OpenCV erkennen und verfolgen.",
+    g3t: "Tabellenextraktion aus Bildern &amp; PDFs", g3d: "Findet Tabellen in gescannten Bildern und PDFs mit OpenCV, liest sie per OCR aus und exportiert sie als CSV.",
+    g4t: "Lebenslauf-Screening", g4d: "Ordnet Lebensläufe mit TF-IDF-Merkmalen und einem Random Forest Berufsfeldern zu, mit 90 % Genauigkeit.",
+    g5t: "Airflow-ETL-Pipeline", g5d: "Airflow-DAGs, die deutsche Mietdaten laden, bereinigen und prüfen, betrieben mit Docker Compose.",
+    g6t: "E-Ladeinfrastruktur in Deutschland", g6d: "Eine Datenpipeline und ein Power-BI-Bericht zur Verteilung der Ladeinfrastruktur in Deutschland.",
+    g7t: "Aktienkurs-Prognose", g7d: "Vergleicht LSTM- und Prophet-Modelle für die Prognose des Google-Aktienkurses.",
+    aboutRole: "Data Scientist · ML, NLP &amp; Computer Vision",
+    f1: "Berlin, deutschlandweit umzugsbereit", f2: "MSc Data Science, Abschluss 02/2027",
+    f3: "Englisch (C1) · Deutsch (B2)", f4: "Ab Februar 2027 in Vollzeit verfügbar",
+    aboutEyebrow: "Über mich", aboutTitle: "Von der Physik zur Data Science",
+    ab1: "Ich habe Physik studiert, bevor ich in die Data Science gewechselt bin, und arbeite bis heute so: mit den Daten anfangen, eine Idee testen und messen, ob sie wirklich etwas bringt.",
+    ab2: "Bei Blue Data Consulting in Surat, Indien, habe ich fast drei Jahre lang ML-, NLP- und Computer-Vision-Lösungen gebaut, von Scraping-Pipelines und OCR-Dokumentenprüfung bis zu Dashboards, die manuelles Reporting ersetzt haben. 2023 wurde ich Mitarbeiter des Jahres.",
+    ab3: "Seit 2024 mache ich meinen MSc in Data Science in Berlin. In meiner Masterarbeit geht es um die Erkennung und Einstufung diabetischer Retinopathie auf Netzhautbildern, und neben dem Studium baue ich Projekte wie FinDoc Copilot, um tiefer in Retrieval- und LLM-Systeme einzusteigen.",
+    eduTitle: "Ausbildung", e1t: "MSc Data Science", e3t: "BSc Physik, First Class",
+    awTitle: "Auszeichnungen", aw1: "3. Platz, All India Amazon Hackathon", aw1d: "2021 · von über 360.000 Teams", aw2: "Mitarbeiter des Jahres",
+    expEyebrow: "Erfahrung", expTitle: "Wo ich gearbeitet habe",
+    j1s: "ML-, NLP- und Computer-Vision-Lösungen von Anfang bis Ende umgesetzt, gemeinsam mit Fachbereich, Engineering und QA, von der Datenerhebung bis zu produktiven Modellen und Dashboards.",
+    j1c1: "<b>98 %</b> Genauigkeit über 5 Produktivmodelle",
+    j1c2: "<b>ca. 70 %</b> weniger manuelles Reporting dank Streamlit-Dashboards",
+    j1c3: "<b>Tage → unter 2 Std.</b> Datenaufbereitung mit Airflow",
+    j1c4: "<b>40 %</b> weniger manuelle Prüfung mit OCR",
+    j1c5: "<b>★</b> Mitarbeiter des Jahres 2023",
+    j2t: "Praktikant AI &amp; Data Science",
+    j2s: "Prognosen, EDA und Reporting, die in zwei produktive ML-Modelle eingeflossen sind.",
+    j2c1: "<b>90 %</b> Genauigkeit bei Umsatzprognosen (ARIMA, SARIMAX)",
+    j2c2: "<b>40 %</b> schnellere Wochenanalyse",
+    j2c3: "<b>+12 %</b> bessere Basismodelle",
+    expNote: "Alle Projekte und Tools im Detail finden Sie auf <a href=\"https://www.linkedin.com/in/snehalkumar-tandel/\" target=\"_blank\" rel=\"noopener\">LinkedIn</a>.",
+    skEyebrow: "Skills", skTitle: "Meine Werkzeuge", skLead: "Hervorgehoben sind die, die ich am meisten nutze.",
+    sk1: "Sprachen &amp; Daten", sk2: "Machine Learning", sk3: "NLP &amp; GenAI", sk4: "Computer Vision",
+    sk5: "Data Engineering &amp; Deployment", sk6: "Visualisierung &amp; BI",
+    ctEyebrow: "Kontakt", ctTitle: "Lassen Sie uns über Ihr Datenproblem sprechen.",
+    ctLead: "Ich suche ab Februar 2027 eine Vollzeitstelle in Data Science oder Machine Learning in Deutschland. Am schnellsten erreichen Sie mich per E-Mail.",
+    footer: "Berlin, Deutschland"
+  };
+
+  var nodes = document.querySelectorAll("[data-i18n]");
+  var EN = {};
+  nodes.forEach(function (n) {
+    var k = n.getAttribute("data-i18n");
+    if (!(k in EN)) EN[k] = n.innerHTML;
+  });
+
+  function setLang(lang) {
+    var dict = lang === "de" ? DE : EN;
+    nodes.forEach(function (n) {
+      var k = n.getAttribute("data-i18n");
+      if (dict[k] !== undefined) n.innerHTML = dict[k];
+    });
+    document.documentElement.lang = lang;
+    document.querySelectorAll(".lang button").forEach(function (b) {
+      b.classList.toggle("is-on", b.getAttribute("data-lang") === lang);
+    });
+    try { localStorage.setItem("siteLang", lang); } catch (e) {}
+  }
+  document.querySelectorAll(".lang button").forEach(function (b) {
+    b.addEventListener("click", function () { setLang(this.getAttribute("data-lang")); });
+  });
+  var saved = "en";
+  try { saved = localStorage.getItem("siteLang") || "en"; } catch (e) {}
+  if (saved === "de") setLang("de");
+
+  /* ---------- mobile menu ---------- */
+  var toggle = document.getElementById("nav-toggle");
+  var links = document.getElementById("nav-links");
+  function closeMenu() {
+    links.classList.remove("is-open");
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.innerHTML = "<i class='bx bx-menu'></i>";
+  }
+  toggle.addEventListener("click", function () {
+    var open = links.classList.toggle("is-open");
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.innerHTML = open ? "<i class='bx bx-x'></i>" : "<i class='bx bx-menu'></i>";
+  });
+  links.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", closeMenu); });
+
+  /* ---------- header border + active link ---------- */
+  var header = document.getElementById("header");
+  var navLinks = document.querySelectorAll(".nav__link");
+  var sections = ["work", "about", "experience", "skills", "contact"].map(function (id) { return document.getElementById(id); });
+  function onScroll() {
+    header.classList.toggle("is-scrolled", window.scrollY > 8);
+    var current = "";
+    sections.forEach(function (s) { if (s && s.getBoundingClientRect().top < 140) current = s.id; });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) current = "contact";
+    if (current === "" && document.getElementById("projects").getBoundingClientRect().top < 140) current = "work";
+    navLinks.forEach(function (a) { a.classList.toggle("is-active", a.getAttribute("href") === "#" + current); });
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- project filter ---------- */
+  var filters = document.querySelectorAll(".filter");
+  var cards = document.querySelectorAll(".card[data-cat]");
+  filters.forEach(function (f) {
+    f.addEventListener("click", function () {
+      var cat = this.getAttribute("data-filter");
+      filters.forEach(function (x) { x.classList.toggle("is-on", x === f); });
+      cards.forEach(function (c) { c.classList.toggle("is-hidden", cat !== "all" && c.getAttribute("data-cat") !== cat); });
+    });
+  });
+
+  /* ---------- reveal once ---------- */
+  var items = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
       });
-
-      var saved = "en";
-      try { saved = localStorage.getItem("siteLang") || "en"; } catch (e) {}
-      applyLanguage(saved);
-
-    })();
-    </script>
+    }, { rootMargin: "0px 0px -8% 0px" });
+    items.forEach(function (el) { io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.classList.add("is-in"); });
+  }
+})();
+</script>
 </body>
 </html>
