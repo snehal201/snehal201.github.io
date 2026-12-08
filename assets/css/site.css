@@ -107,6 +107,7 @@ ul{ margin: 0; padding: 0; list-style: none; }
   background: var(--accent); border-radius: 2px;
 }
 .nav__right{ display: flex; align-items: center; gap: .75rem; }
+.nav__cv{ box-shadow: none; }
 .lang{ display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
 .lang button{
   border: 0; background: transparent; padding: .38rem .6rem;
@@ -142,9 +143,12 @@ ul{ margin: 0; padding: 0; list-style: none; }
 .hero__title{ font-size: clamp(2.3rem, 5vw, 3.6rem); font-weight: 800; margin: 1.25rem 0 1.25rem; }
 .hero__title .hl{ color: var(--accent); }
 .hero__lead{ font-size: 1.12rem; color: var(--ink-2); max-width: 560px; }
-.hero__cta{ display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
-.hero__meta{ display: flex; flex-wrap: wrap; gap: 1.25rem; margin-top: 2rem; color: var(--muted); font-size: .9rem; }
-.hero__meta span{ display: inline-flex; align-items: center; gap: .4rem; }
+.hero__cta{ display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 2rem; }
+.hero__cta .btn{ padding-left: 1.05rem; padding-right: 1.05rem; }
+.hero__cta .btn[aria-label]{ padding-left: .8rem; padding-right: .8rem; }
+.hero__meta{ display: flex; flex-wrap: wrap; gap: .6rem 1.1rem; margin-top: 2rem; color: var(--muted); font-size: .9rem; }
+.hero__meta > span, .hero__meta a{ display: inline-flex; align-items: center; gap: .4rem; }
+.hero__meta a:hover{ color: var(--ink); }
 .hero__meta i{ font-size: 1.1rem; color: var(--ink-2); }
 
 /* search console visual */
@@ -367,6 +371,8 @@ ul{ margin: 0; padding: 0; list-style: none; }
   .nav__link.is-active::after{ display: none; }
   .nav__toggle{ display: block; }
   .brand__name{ display: none; }
+  .nav__cv{ padding: .5rem .7rem; }
+  .nav__cv span{ display: none; }
   .grid, .skills, .awards{ grid-template-columns: 1fr; }
   .job{ grid-template-columns: 1fr; gap: 12px; padding: 22px; }
   .case__body{ padding: 26px 22px; }
