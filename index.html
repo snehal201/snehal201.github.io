@@ -104,7 +104,7 @@
             <div class="section-head reveal">
                 <span class="eyebrow" data-i18n="workEyebrow">Selected work</span>
                 <h2 data-i18n="workTitle">Projects you can try in the browser</h2>
-                <p data-i18n="workLead">Three projects with live demos: what the problem was, how I approached it and what came out of it.</p>
+                <p data-i18n="workLead">Four projects with live demos: what the problem was, how I approached it and what came out of it.</p>
             </div>
 
             <div class="cases">
@@ -140,8 +140,38 @@
                     </div>
                 </article>
 
-                <!-- Rent predictor -->
+                <!-- Bank complaints -->
                 <article class="case case--flip reveal">
+                    <div class="case__media">
+                        <div class="case__shot"><img src="assets/img/complaint-triage.jpg" alt="Complaint triage demo showing template check, team routing and relief risk for an overdraft complaint" loading="lazy"></div>
+                    </div>
+                    <div class="case__body">
+                        <div class="case__kicker">
+                            <span class="badge">NLP · Classification</span>
+                            <span class="badge badge--live"><i class='bx bx-radio-circle-marked'></i> <span data-i18n="bLive">Live demo</span></span>
+                        </div>
+                        <h3 class="case__title" data-i18n="c4t">Bank Complaint Triage</h3>
+                        <p class="case__sub" data-i18n="c4sub">Paste a bank complaint: the models spot mass template letters, pick the team and rank how likely the bank owes a fix.</p>
+                        <ul class="case__steps">
+                            <li><strong data-i18n="lblProblem">Problem</strong><span data-i18n="c4p">A complaint team gets thousands of letters a month, most of them near-copies, and has to sort them by hand.</span></li>
+                            <li><strong data-i18n="lblApproach">Approach</strong><span data-i18n="c4a">78,284 real CFPB complaints: template detection, a 16-topic NMF model, a TF-IDF + logistic regression router and a relief-risk model with bank names masked.</span></li>
+                            <li><strong data-i18n="lblResult">Result</strong><span data-i18n="c4r">64% of complaints can be routed automatically at 94% accuracy, and the top 20% of the sorted queue holds 43% of the cases that ended with a fix.</span></li>
+                        </ul>
+                        <div class="metrics">
+                            <div class="metric"><b>0.85</b><span>macro F1</span></div>
+                            <div class="metric"><b>64% · 94%</b><span data-i18n="c4m1">auto-routed · correct</span></div>
+                            <div class="metric"><b>0.74</b><span>ROC AUC</span></div>
+                        </div>
+                        <div class="stack"><span>Python</span><span>scikit-learn</span><span>NLP</span><span>pandas</span><span>Streamlit</span><span>Vercel</span></div>
+                        <div class="case__links">
+                            <a class="btn btn--primary btn--sm" href="https://bank-complaint-insights.vercel.app/" target="_blank" rel="noopener"><i class='bx bx-play-circle'></i> <span data-i18n="tryDemo">Try the demo</span></a>
+                            <a class="btn btn--ghost btn--sm" href="https://github.com/snehal201/bank-complaint-insights" target="_blank" rel="noopener"><i class='bx bxl-github'></i> <span data-i18n="code">Code</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Rent predictor -->
+                <article class="case reveal">
                     <div class="case__media">
                         <div class="case__shot"><img src="assets/img/RentPredictor.png" alt="German Rent Predictor web app form" loading="lazy"></div>
                     </div>
@@ -166,7 +196,7 @@
                 </article>
 
                 <!-- Obesity dashboard -->
-                <article class="case reveal">
+                <article class="case case--flip reveal">
                     <div class="case__media">
                         <div class="case__shot"><img src="assets/img/ObesityDashbord.png" alt="Obesity data analysis dashboard with charts and filters" loading="lazy"></div>
                     </div>
@@ -415,7 +445,7 @@
     st1: "Jahre ML-Praxis in der Industrie", st2: "ML-Projekte von Anfang bis Ende umgesetzt",
     st3: "Genauigkeit über 5 Produktivmodelle", st4s: ".", st4: "Platz von über 360.000 Teams, Amazon Hackathon",
     workEyebrow: "Ausgewählte Projekte", workTitle: "Projekte zum Ausprobieren im Browser",
-    workLead: "Drei Projekte mit Live-Demo: was das Problem war, wie ich es angegangen bin und was dabei herauskam.",
+    workLead: "Vier Projekte mit Live-Demo: was das Problem war, wie ich es angegangen bin und was dabei herauskam.",
     bFeatured: "Highlight", bLive: "Live-Demo",
     lblProblem: "Problem", lblApproach: "Ansatz", lblResult: "Ergebnis",
     c1sub: "Fragen zu Geschäftsberichten und Bankvorschriften auf Deutsch oder Englisch, mit Quellseite zu jeder Antwort.",
@@ -424,6 +454,12 @@
     c1r: "Die richtige Textstelle steht fast 3× so oft an erster Stelle (10 Geschäftsberichte, 16 Testfragen).",
     tryDemo: "Demo ausprobieren", code: "Code",
     wakeNote: "Kostenloses Hosting: Start kann ca. 30 s dauern.",
+    c4t: "Triage von Bankbeschwerden",
+    c4sub: "Eine Bankbeschwerde einfügen: Die Modelle erkennen Massen-Vorlagenbriefe, wählen das Team und schätzen, wie wahrscheinlich die Bank nachbessern muss.",
+    c4p: "Ein Beschwerdeteam erhält Tausende Briefe im Monat, viele davon fast identisch, und sortiert sie von Hand.",
+    c4a: "78.284 echte CFPB-Beschwerden: Vorlagenerkennung, ein NMF-Themenmodell mit 16 Themen, ein Router aus TF-IDF und logistischer Regression sowie ein Abhilfe-Risikomodell mit maskierten Banknamen.",
+    c4r: "64 % der Beschwerden lassen sich automatisch zuordnen, zu 94 % korrekt, und die oberen 20 % der sortierten Warteschlange enthalten 43 % der Fälle mit Abhilfe.",
+    c4m1: "automatisch · korrekt",
     c2t: "Mietpreis-Vorhersage Deutschland",
     c2sub: "Schätzt die Monatsmiete einer Wohnung in Deutschland aus wenigen Angaben.",
     c2p: "Mieten schwanken stark nach Bundesland, Größe und Baujahr. Ob eine Miete fair ist, lässt sich schwer einschätzen.",
